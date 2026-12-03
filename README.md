@@ -7,7 +7,7 @@ Contents to hydrate with /oc after creation:
   2. Every issue is on the Lab work board: https://github.com/orgs/haimcslab/projects/1
   3. Work that touches more than one repo starts as an issue in haimcslab/lab-ops. Never push to, open PRs in, or change settings of another repo; hand off with an issue there.
   4. Repo create/archive/delete only through a lab-ops "Repo request" issue.
-  5. Changes that apply to Azure need Riley's (`rlyshw`) review before merge.
+  5. **Review and merge follow the tiers below.** (See `CONTRIBUTING.md`, "Review and merge".)
   6. Never commit secrets; refer to them by name.
   7. Agents do not edit `.github/workflows/`; propose workflow YAML in the PR description.
   8. Each repo's `AGENTS.md` holds repo-specific rules and points back to this file.
